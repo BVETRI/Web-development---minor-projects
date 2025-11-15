@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<head>
+    <title>vertical marquee</title>
+    <style>
+.marquee-container{
+    height: 1000px;
+    width:200
+    overflow:hidden;
+    position:relative;
+    text-align: center;
+    background-color:blue;
+}
+.marquee{
+    display:inline-block;
+    animation: scroll-up 5s linear infinite;
+}
+@keyframes scroll-up {
+  0%{
+    transform: translateZ(100%);
+  }
+  100%{
+    transform: translateY(-100%);
+  }
+}
+    </style>
+<body>
+    <div class="marquee-container">
+      <div class="marquee">
+        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Corrupti dicta nihil a nulla, laborum odit, ullam ipsum nobis architecto accusamus laudantium excepturi repellendus quasi omnis dolorum delectus perspiciatis, numquam ea.</p>
+    <p>this is scrolling</p>
+    <p>third line</p>
+      </div>
+    </div>  
+</body>
+</head>
